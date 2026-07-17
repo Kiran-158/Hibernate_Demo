@@ -10,11 +10,11 @@
         </property>
 
         <property name="hibernate.connection.username">
-            root
+            ur username
         </property>
 
         <property name="hibernate.connection.password">
-            king123
+            ur password
         </property>
 
         <property name="hibernate.hbm2ddl.auto">update</property>
